@@ -1,0 +1,16 @@
+{
+  "name": "OniricStreams.Data",
+  "rootNamespace": "OniricStreams.Data",
+  "references": [
+    "OniricStreams.Core"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
